@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+output/
+outputs/
+checkpoint*.json
+logs/
+storage_state*.json
+browser-profile/
+node_modules/
+.DS_Store

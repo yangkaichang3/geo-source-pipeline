@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geo-source-pipeline"
+version = "0.1.0"
+description = "A synthetic-data pipeline for exploring cited-source analysis in GEO workflows."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "Chang Y."}]
+
+[project.scripts]
+geo-source-demo = "geo_source_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

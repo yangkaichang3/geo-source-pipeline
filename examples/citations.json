@@ -1,0 +1,26 @@
+[
+  {
+    "platform": "Northstar AI",
+    "query": "How do AI assistants choose cited sources?",
+    "url": "https://www.example.com/guides/ai-discovery?utm_source=northstar",
+    "title": "A fictional guide to AI discovery"
+  },
+  {
+    "platform": "Lumen Chat",
+    "query": "How do AI assistants choose cited sources?",
+    "url": "http://example.com/guides/ai-discovery?utm_campaign=demo#summary",
+    "title": "AI discovery guide"
+  },
+  {
+    "platform": "Northstar AI",
+    "query": "What makes a source easy to cite?",
+    "url": "https://example.org/research/citation-structure?ref=chat",
+    "title": "Citation structure research"
+  },
+  {
+    "platform": "Lumen Chat",
+    "query": "What makes a source easy to cite?",
+    "url": "https://docs.example.net/structured-pages?b=2&a=1&utm_medium=chat",
+    "title": "Structured pages"
+  }
+]
