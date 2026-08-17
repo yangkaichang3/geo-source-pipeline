@@ -2,7 +2,16 @@
 
 An exploratory prototype built to validate whether citations from AI answers could be transformed into a clean, comparable corpus for GEO source analysis. It prioritizes workflow validation and inspectable data transformations over production crawling scale.
 
-This public repository is a small reconstruction of the source-processing workflow. It runs entirely on fictional citations and synthetic saved HTML. It contains no customer workbooks, captured customer content, platform accounts, cookies, private selectors, or credentials.
+## At a glance
+
+| | |
+| --- | --- |
+| **Problem** | Raw AI citations contain duplicate pages, tracking parameters, inconsistent URL forms, and extraction failures that make simple counts unreliable. |
+| **My role** | Framed the source-analysis question, defined URL identity and provenance rules, separated extraction states, designed checkpoint behavior, and evaluated what the pipeline could support as product evidence. |
+| **Prototype outcome** | A deterministic demo transforms four fictional citation occurrences into three canonical sources while preserving where each citation appeared and reusing completed checkpoints. |
+| **Evidence in this repo** | URL normalization, provenance-preserving deduplication, fixture extraction, atomic checkpoints, aggregation, unit tests, CI, and a synthetic end-to-end report. |
+
+**Start with the result:** [read the synthetic sample report](docs/sample-report.md). It exposes the normalized sources, occurrence counts, extraction states, and interpretation boundary without collecting live pages.
 
 ## Why
 
